@@ -82,7 +82,7 @@ C/C++은 독학으로 익히며 개발 역량을 넓혀왔습니다.
 | **기술 스택** | C++, C#, PCB 설계, Microsoft Graph API |
 | **성과** | 소프트웨어 구현과 하드웨어 설계를 연계한 통합 워크스페이스 시스템 제작 |
 | **GitHub** | [ESP32 버전](https://github.com/wglol242/MS_ToDo), [아두이노 버전](https://github.com/wglol242/Workspace_Assistant) |
-| **영상자료** | [바로가기](https://studio.youtube.com/video/rwC6mhzcwMM/edit) |
+| **영상자료** | [바로가기](https://youtube.com/shorts/rwC6mhzcwMM) |
 
 </div>
 
