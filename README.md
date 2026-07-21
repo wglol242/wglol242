@@ -81,7 +81,7 @@ C/C++은 독학으로 익히며 개발 역량을 넓혀왔습니다.
 | **작업 인원** | 1명 |
 | **기술 스택** | C++, C#, PCB 설계, Microsoft Graph API |
 | **성과** | 소프트웨어 구현과 하드웨어 설계를 연계한 통합 워크스페이스 시스템 제작 |
-| **GitHub** | [바로가기](https://github.com/wglol242/MS_ToDo) |
+| **GitHub** | [ESP32 버전](https://github.com/wglol242/MS_ToDo), [아두이노 버전](https://github.com/wglol242/Workspace_Assistant) |
 | **영상자료** | [바로가기](https://www.youtube.com/shorts/xw0jj7G-Dvg) |
 
 </div>
@@ -131,7 +131,7 @@ C/C++은 독학으로 익히며 개발 역량을 넓혀왔습니다.
 | **역할** | 백엔드 담당, 기술 구현 |
 | **기술 스택** | Python, Docker, Gemini API |
 | **성과** | AI 자동 태깅, 멀티 벡터 검색, 하이브리드 검색, LLM 리랭킹을 결합한 지능형 북마크 탐색 시스템 구현 |
-| **GitHub** | [ESP32 버전](https://github.com/wglol242/Tagscope_AI), [아두이노 버전](https://github.com/wglol242/Workspace_Assistant)|
+| **GitHub** | [바로가기](https://github.com/wglol242/Tagscope_AI) |
 | **영상자료** | [바로가기](https://www.youtube.com/watch?v=7VTFM_E_Vh4) |
 
 </div>
