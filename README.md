@@ -132,7 +132,7 @@ C/C++은 독학으로 익히며 개발 역량을 넓혀왔습니다.
 | **기술 스택** | Python, Docker, Gemini API |
 | **성과** | AI 자동 태깅, 멀티 벡터 검색, 하이브리드 검색, LLM 리랭킹을 결합한 지능형 북마크 탐색 시스템 구현 |
 | **GitHub** | [ESP32 버전](https://github.com/wglol242/Tagscope_AI), [아두이노 버전](https://github.com/wglol242/Workspace_Assistant)|
-| **영상자료** | [바로가기](https://www.youtube.com/shorts/rwC6mhzcwMM) |
+| **영상자료** | [바로가기](https://www.youtube.com/watch?v=7VTFM_E_Vh4) |
 
 </div>
 
