@@ -68,7 +68,7 @@ C/C++은 독학으로 익히며 개발 역량을 넓혀왔습니다.
 ### 2. Workspace Assistant - 워크스페이스용 IoT 디바이스 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/78c99d34-3dae-4861-9022-b87fe313aee1" width="600" height="300"/>
+  <img src="https://github.com/user-attachments/assets/97909fa1-adcf-4fc4-96cf-74294fa4c559" width="600" height="300"/>
 </p>
 
 <div align="center">
