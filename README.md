@@ -43,6 +43,10 @@ C/C++은 독학으로 익히며 개발 역량을 넓혀왔습니다.
 
 ### 1. Nyang-Moji - 고양이 짤방 사이트
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9ff9d7da-f385-4039-a80d-10be549c3cb9" width="600" height="300"/>
+</p>
+
 <div align="center">
 
 **사진 · GIF · 밈 · 애니 고양이 짤방 및 200×200 스티커 제작 웹 서비스**
