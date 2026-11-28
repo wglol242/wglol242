@@ -41,7 +41,28 @@ C/C++은 독학으로 익히며 개발 역량을 넓혀왔습니다.
 
 ## 📂 Projects
 
-### 1. Screw Finder - 비전 기반 나사 검출기
+### 1. Nyang-Moji - 고양이 짤방 사이트
+
+<div align="center">
+
+**사진 · GIF · 밈 · 애니 고양이 짤방 및 200×200 스티커 제작 웹 서비스**
+
+
+| 항목 | 내용 |
+|------|------|
+| **기간** | 2026.11 ~ 운영 중 |
+| **작업 인원** | 1명 |
+| **역할** | 기획 · 프론트엔드 · 백엔드 · 배포 및 운영 |
+| **기술 스택** | Python, FastAPI, PyTorch, Pillow, HTML/CSS/JS, Docker |
+| **성과** | 로컬 AI 고양이 판별, 실시간 자막·필터, 움직이는 GIF 자막 합성 및 200×200 스티커(2MB 이하) 변환, 다국어(KO/EN) SEO를 갖춘 웹 서비스 직접 배포 및 운영 |
+| **웹사이트** | [바로가기](https://nyangmoji.com) |
+| **GitHub** | [바로가기](https://github.com/wglol242/Nyang-Moji) |
+
+</div>
+
+---
+
+### 2. Screw Finder - 비전 기반 나사 검출기
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/791631fc-a63f-4e87-a89c-bb742cf7b884" width="600" height="300"/>
@@ -66,7 +87,7 @@ C/C++은 독학으로 익히며 개발 역량을 넓혀왔습니다.
 
 ---
 
-### 2. Workspace Assistant - 워크스페이스용 IoT 디바이스 
+### 3. Workspace Assistant - 워크스페이스용 IoT 디바이스 
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/97909fa1-adcf-4fc4-96cf-74294fa4c559" width="600" height="300"/>
@@ -90,7 +111,7 @@ C/C++은 독학으로 익히며 개발 역량을 넓혀왔습니다.
 
 ---
 
-### 3. SenseBelt - Assist Belt with Haptic Feedback
+### 4. SenseBelt - Assist Belt with Haptic Feedback
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/aaac73ed-e58d-47e8-bc59-ff4674d7bf4d" width="600" height="300"/>
@@ -115,7 +136,7 @@ C/C++은 독학으로 익히며 개발 역량을 넓혀왔습니다.
 
 ---
 
-### 4. Tagscope AI - AI 기반 지능형 북마크 시스템
+### 5. Tagscope AI - AI 기반 지능형 북마크 시스템
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5ab926c7-86b0-4348-8312-6170c9de24c7" width="600" height="300"/>
